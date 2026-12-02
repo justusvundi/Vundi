@@ -1,2 +1,2 @@
-# Vundi
-Justus Vundi
+# Vundi_project
+Justus Vundi personal project
